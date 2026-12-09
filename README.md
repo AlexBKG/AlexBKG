@@ -97,7 +97,7 @@ Me gusta comprender cómo funcionan los sistemas complejos, explorar nuevas tecn
 ### Contacto
 
 <p align="center">
-  <a href="mailto:adbenavidesc@unal.edu.co">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=adbenavidesc@unal.edu.co&su=Contacto%20desde%20GitHub">
     <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.instagram.com/alex.bkwa.04/">
@@ -202,7 +202,7 @@ I enjoy understanding how complex systems work, exploring new technologies and d
 ### Contact me
 
 <p align="center">
-  <a href="mailto:adbenavidesc@unal.edu.co">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=adbenavidesc@unal.edu.co&su=Contacto%20desde%20GitHub">
     <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.instagram.com/alex.bkwa.04/">
