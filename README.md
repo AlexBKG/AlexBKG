@@ -96,7 +96,7 @@ Me gusta comprender cómo funcionan los sistemas complejos, explorar nuevas tecn
 
 ### Contacto
 
-[Correo](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/adn_2004alex/) · [GitHub](https://github.com/AlexBKG)
+[Correo](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/alex.bkwa.04/) · [GitHub](https://github.com/AlexBKG)
 
 <p align="center"><i>Siempre aprendiendo. Siempre construyendo.</i></p>
 
@@ -188,7 +188,7 @@ I enjoy understanding how complex systems work, exploring new technologies and d
 
 ### Contact me
 
-[Email](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/adn_2004alex/) · [GitHub](https://github.com/AlexBKG)
+[Email](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/alex.bkwa.04/) · [GitHub](https://github.com/AlexBKG)
 
 <p align="center"><i>Always learning. Always building.</i></p>
 
