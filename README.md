@@ -1,15 +1,10 @@
-<h1 align="center">Hi, I'm Adrian Alexander Benavides</h1>
-
-<h3 align="center">
-  Systems & Computing Engineering | Alex BKG Coding
-</h3>
-
 <p align="center">
-  Artificial Intelligence · Software Engineering · Scientific Computing
-</p>
-
-<p align="center">
-  Universidad Nacional de Colombia | Bogotá, Colombia
+  <a href="https://github.com/AlexBKG">
+    <img src="https://img.shields.io/badge/🇺🇸_English-7C3AED?style=for-the-badge" alt="English"/>
+  </a>
+  <a href="https://github.com/AlexBKG/AlexBKG/blob/main/README.es.md">
+    <img src="https://img.shields.io/badge/🇨🇴_Español-21262D?style=for-the-badge" alt="Español"/>
+  </a>
 </p>
 
 ---
