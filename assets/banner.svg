@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 306" width="1000" height="306" role="img" aria-labelledby="t d">
+<title id="t">ALEX BKG CODING</title><desc id="d">Artificial Intelligence · Software · Science</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10091c"/><stop offset="1" stop-color="#451b70"/></linearGradient><clipPath id="clip"><rect width="1000" height="306" rx="22"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1000" height="306" fill="url(#bg)"/>
+<g fill="none" stroke="#a855f7" opacity=".14" stroke-width="2.5"><path d="M700 -8 L572 153 L700 314"/><path d="M752 -8 L624 153 L752 314"/><path d="M804 -8 L676 153 L804 314"/><path d="M856 -8 L728 153 L856 314"/><path d="M908 -8 L780 153 L908 314"/><path d="M960 -8 L832 153 L960 314"/><path d="M1012 -8 L884 153 L1012 314"/></g>
+<g text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text x="500" y="102" font-size="66" font-weight="700" letter-spacing="5" fill="#f3e8ff">ALEX BKG</text><text x="500" y="158" font-size="26" letter-spacing="18" fill="#d8b4fe">CODING</text><text x="500" y="231" font-size="24" fill="#e9d5ff">Artificial Intelligence · Software · Science</text></g></g></svg>

@@ -1,129 +1,195 @@
 <p align="center">
-  <a href="https://github.com/AlexBKG">
-    <img src="https://img.shields.io/badge/🇺🇸_English-7C3AED?style=for-the-badge" alt="English"/>
-  </a>
-  <a href="https://github.com/AlexBKG/AlexBKG/blob/main/README.es.md">
-    <img src="https://img.shields.io/badge/🇨🇴_Español-21262D?style=for-the-badge" alt="Español"/>
-  </a>
+  <img src="assets/banner.svg" alt="ALEX BKG CODING — Artificial Intelligence · Software · Science" width="100%" />
+</p>
+
+<h3 align="center">Adrian Alexander Benavides</h3>
+<p align="center">Universidad Nacional de Colombia · Bogotá</p>
+
+---
+
+<p align="center"><b>Language / Idioma</b></p>
+<p align="center"><sub>Open your language below / Abre tu idioma abajo</sub></p>
+
+<details name="profile-language">
+<summary><b>🇨🇴 Español</b></summary>
+
+<p align="center"><b>Ingeniería de Sistemas y Computación</b></p>
+
+### Sobre mí
+
+Soy estudiante de Ingeniería de Sistemas y Computación de la Universidad Nacional de Colombia, interesado en la relación entre la inteligencia artificial, las matemáticas, la ingeniería de software y la computación científica.
+
+<details>
+<summary><b>Áreas de interés</b></summary>
+
+Me gusta comprender cómo funcionan los sistemas complejos, explorar nuevas tecnologías y desarrollar soluciones computacionales para problemas científicos y de ingeniería.
+
+- Inteligencia artificial y aprendizaje automático
+- Compiladores y lenguajes de programación
+- Ciberseguridad y criptografía
+- Modelos estocásticos y programación probabilística
+- Computación cuántica y neurociencia computacional
+- Ingeniería de software y simulación científica
+
+</details>
+
+---
+
+### Tecnologías y herramientas
+
+<p align="center"><img src="assets/stack.svg" alt="Python, Java, C++, PyTorch, JavaScript, React, Django, Docker, Git, PostgreSQL, LaTeX, Lark" width="84%" /></p>
+
+<details>
+<summary><b>Todas las tecnologías y herramientas</b></summary>
+
+- **Lenguajes de programación:** Python, Java, C++, JavaScript
+- **IA, compiladores y computación científica:** PyTorch, Matplotlib, Lark, ns-3
+- **Desarrollo web:** HTML5, CSS3, React, Django, Flask
+- **Bases de datos:** MySQL, PostgreSQL, MongoDB
+- **Herramientas de desarrollo:** Git, GitHub, Docker, VS Code, LaTeX
+
+</details>
+
+---
+
+### Proyectos destacados
+
+<p align="center">
+  <a href="https://github.com/AlexBKG/NeuroCheck"><img src="assets/neurocheck-es.svg" alt="NeuroCheck: Compilador de redes neuronales; Python · Lark · PyTorch" width="48%" /></a>
+  <a href="https://github.com/AlexBKG/ME01-proyecto-smurfs"><img src="assets/smurfs-es.svg" alt="Detección de smurfs: Programación probabilística; Python · Inferencia bayesiana" width="48%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AlexBKG/Umigo"><img src="assets/umigo-es.svg" alt="Umigo: Plataforma de alojamiento estudiantil; Django · Docker" width="48%" /></a>
+  <img src="assets/brain-es.svg" alt="Simulador cerebral: Visualización cerebral experimental; Investigación personal · En desarrollo" width="48%" />
+</p>
+
+<details>
+<summary><b>Detalles de los proyectos</b></summary>
+
+- **NeuroCheck:** Compilador educativo para NeuroLang, un lenguaje de dominio específico para redes neuronales. Incluye análisis léxico, sintáctico y semántico, parser LALR, AST, validación dimensional y generación de código Python/PyTorch.
+- **Detección de smurfs:** Proyecto académico colaborativo que aplica modelos estocásticos y programación probabilística al emparejamiento de jugadores y detección de smurfs. Incluye inferencia bayesiana, Elo y simulación estocástica.
+- **Umigo:** Proyecto colaborativo de software que ayuda a estudiantes universitarios a encontrar alojamiento en Bogotá.
+- **Simulador cerebral:** Proyecto personal experimental sobre estímulos auditivos y modelos teóricos de actividad neuronal. No es un modelo cerebral validado.
+
+</details>
+
+---
+
+### Intereses de investigación y proyectos experimentales
+
+- Neurociencia computacional y visualización cerebral interactiva
+- Simulación de estímulos auditivos y modelos teóricos de actividad neuronal
+- Circuitos cuánticos y computación cuántica
+- Criptografía AES y análisis mediante teoría de grafos
+- Redes móviles ad hoc (MANET) y modelos estocásticos de movilidad
+
+---
+
+### Estadísticas de GitHub
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=AlexBKG&amp;locale=es&amp;bg_color=0D1117&amp;title_color=C084FC&amp;text_color=E6EDF3&amp;border_color=30363D&amp;show_icons=true&amp;custom_title=Estad%C3%ADsticas+de+AlexBKG&amp;card_width=450&amp;include_all_commits=true&amp;icon_color=A855F7&amp;ring_color=A855F7" alt="Estadísticas de GitHub" width="56%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlexBKG&amp;locale=es&amp;bg_color=0D1117&amp;title_color=C084FC&amp;text_color=E6EDF3&amp;border_color=30363D&amp;layout=compact&amp;card_width=320&amp;custom_title=Lenguajes+m%C3%A1s+utilizados" alt="Lenguajes más utilizados" width="40%" />
 </p>
 
 ---
 
-## About me
+### Contacto
 
-I'm a Systems and Computing Engineering student at the Universidad Nacional de Colombia, interested in the intersection of computer science, mathematics and physics.
+[Correo](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/adn_2004alex/) · [GitHub](https://github.com/AlexBKG)
+
+<p align="center"><i>Siempre aprendiendo. Siempre construyendo.</i></p>
+
+</details>
+
+<details name="profile-language" open>
+<summary><b>🇺🇸 English</b></summary>
+
+<p align="center"><b>Systems &amp; Computing Engineering</b></p>
+
+### About me
+
+I'm a Systems and Computing Engineering student at the Universidad Nacional de Colombia, exploring the intersection of artificial intelligence, mathematics, software engineering and scientific computing.
+
+<details>
+<summary><b>Areas of interest</b></summary>
 
 I enjoy understanding how complex systems work, exploring new technologies and developing computational solutions to scientific and engineering problems.
 
-My main areas of interest include:
+- Artificial Intelligence and Machine Learning
+- Compilers and programming languages
+- Cybersecurity and cryptography
+- Stochastic models and probabilistic programming
+- Quantum computing and computational neuroscience
+- Software engineering and scientific simulation
 
-- Artificial Intelligence and Machine Learning.
-- Compilers and programming languages.
-- Cybersecurity and cryptography.
-- Stochastic models and probabilistic programming.
-- Quantum computing and computational neuroscience.
-- Software engineering and scientific simulation.
-
-## Technologies and tools
-
-### Programming languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### AI and scientific computing
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Lark](https://img.shields.io/badge/Lark-7C3AED?style=for-the-badge)
-![ns-3](https://img.shields.io/badge/ns--3-343434?style=for-the-badge)
-
-### Web development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-
-### Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### Development tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+</details>
 
 ---
 
-## Featured projects
+### Technology stack
 
-### [NeuroCheck](https://github.com/AlexBKG/NeuroCheck)
+<p align="center"><img src="assets/stack.svg" alt="Python, Java, C++, PyTorch, JavaScript, React, Django, Docker, Git, PostgreSQL, LaTeX, Lark" width="84%" /></p>
 
-An educational compiler for describing and validating neural network architectures through NeuroLang, a domain-specific programming language.
+<details>
+<summary><b>All technologies and tools</b></summary>
 
-- Lexical, syntactic and semantic analysis.
-- LALR parsing and abstract syntax trees.
-- Neural network dimension validation.
-- Python and PyTorch code generation.
+- **Programming languages:** Python, Java, C++, JavaScript
+- **AI, compilers and scientific computing:** PyTorch, Matplotlib, Lark, ns-3
+- **Web development:** HTML5, CSS3, React, Django, Flask
+- **Databases:** MySQL, PostgreSQL, MongoDB
+- **Development tools:** Git, GitHub, Docker, VS Code, LaTeX
 
-**Technologies:** Python, Lark, PyTorch, JavaScript.
-
-### [Smurf Detection and Matchmaking](https://github.com/AlexBKG/ME01-proyecto-smurfs)
-
-Collaborative academic project exploring probabilistic programming and stochastic models for player matchmaking and smurf detection in competitive multiplayer games.
-
-**Topics:** Bayesian inference, Elo rating, stochastic simulation and probabilistic programming.
-
-### [Umigo](https://github.com/AlexBKG/Umigo)
-
-A collaborative software project aimed at helping university students find accommodation in Bogotá.
-
-**Technologies:** Python, Django and Docker.
+</details>
 
 ---
 
-## Research interests and experimental projects
-
-- Computational neuroscience and interactive brain visualization.
-- Simulation of auditory stimuli and neural activity.
-- Quantum circuits and quantum computing.
-- AES cryptography and graph-based analysis.
-- Mobile ad hoc networks and stochastic mobility models.
-
----
-
-## GitHub statistics
+### Featured projects
 
 <p align="center">
-  <img height="170" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=AlexBKG&show_icons=true&custom_title=AlexBKG%20-%20GitHub%20Stats&card_width=450&include_all_commits=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&ring_color=A855F7&text_color=E6EDF3&border_color=30363D" />
-  <img height="170" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlexBKG&layout=compact&card_width=300&custom_title=Most%20Used%20Languages&bg_color=0D1117&title_color=C084FC&text_color=E6EDF3&border_color=30363D" />
+  <a href="https://github.com/AlexBKG/NeuroCheck"><img src="assets/neurocheck-en.svg" alt="NeuroCheck: Neural network compiler; Python · Lark · PyTorch" width="48%" /></a>
+  <a href="https://github.com/AlexBKG/ME01-proyecto-smurfs"><img src="assets/smurfs-en.svg" alt="Smurf Detection: Probabilistic programming; Python · Bayesian inference" width="48%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AlexBKG/Umigo"><img src="assets/umigo-en.svg" alt="Umigo: Student housing platform; Django · Docker" width="48%" /></a>
+  <img src="assets/brain-en.svg" alt="Brain Simulator: Experimental brain visualization; Personal research project · In progress" width="48%" />
+</p>
+
+<details>
+<summary><b>Project details</b></summary>
+
+- **NeuroCheck:** An educational compiler for NeuroLang, a domain-specific language for neural networks. Includes lexical, syntactic and semantic analysis, LALR parsing, ASTs, dimension validation and Python/PyTorch code generation.
+- **Smurf Detection:** Collaborative academic project applying stochastic models and probabilistic programming to player matchmaking and smurf detection. Uses Bayesian inference, Elo ratings and stochastic simulation.
+- **Umigo:** Collaborative software project helping university students find accommodation in Bogotá.
+- **Brain Simulator:** Personal experimental project exploring auditory stimuli and theoretical models of neural activity. Not a validated brain model.
+
+</details>
+
+---
+
+### Research interests & experimental projects
+
+- Computational neuroscience and interactive brain visualization
+- Simulation of auditory stimuli and theoretical models of neural activity
+- Quantum circuits and quantum computing
+- AES cryptography and graph-based analysis
+- Mobile ad hoc networks (MANET) and stochastic mobility models
+
+---
+
+### GitHub statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=AlexBKG&amp;locale=en&amp;bg_color=0D1117&amp;title_color=C084FC&amp;text_color=E6EDF3&amp;border_color=30363D&amp;show_icons=true&amp;custom_title=AlexBKG+-+GitHub+Stats&amp;card_width=450&amp;include_all_commits=true&amp;icon_color=A855F7&amp;ring_color=A855F7" alt="GitHub statistics" width="56%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AlexBKG&amp;locale=en&amp;bg_color=0D1117&amp;title_color=C084FC&amp;text_color=E6EDF3&amp;border_color=30363D&amp;layout=compact&amp;card_width=320&amp;custom_title=Most+Used+Languages" alt="Top languages" width="40%" />
 </p>
 
 ---
 
-## Contact me
+### Contact me
 
-<p align="center">
-  <a href="mailto:adbenavidesc@unal.edu.co">
-    <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.instagram.com/adn_2004alex/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://github.com/AlexBKG">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+[Email](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/adn_2004alex/) · [GitHub](https://github.com/AlexBKG)
 
-<p align="center">
-  <i>Always learning. Always building.</i>
-</p>
+<p align="center"><i>Always learning. Always building.</i></p>
+
+</details>
