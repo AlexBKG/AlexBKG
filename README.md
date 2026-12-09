@@ -9,7 +9,10 @@ Ingeniero de Sistemas y Computación 📚💻 de la Universidad Nacional de Colo
 - 🔹 **DevOps**: Git
 
 ## 📊 GitHub Stats
-![AlexBKG's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AlexBKG&show_icons=true&theme=radical)
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=AlexBKG&show_icons=true&bg_color=0D1117&title_color=BF40BF&icon_color=A855F7&text_color=E6EDF3&border_color=30363D)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=AlexBKG&layout=compact&bg_color=0D1117&title_color=BF40BF&text_color=E6EDF3&border_color=30363D)
 
 ## 📫 Conéctate conmigo
 📧 adbenavidesc@unal.edu.co   
