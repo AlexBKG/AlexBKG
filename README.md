@@ -97,6 +97,9 @@ Me gusta comprender cómo funcionan los sistemas complejos, explorar nuevas tecn
 ### Contacto
 
 [Correo](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/alex.bkwa.04/) · [GitHub](https://github.com/AlexBKG)
+<a href="https://wa.me/573187315920">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
 
 <p align="center"><i>Siempre aprendiendo. Siempre construyendo.</i></p>
 
@@ -189,6 +192,9 @@ I enjoy understanding how complex systems work, exploring new technologies and d
 ### Contact me
 
 [Email](mailto:adbenavidesc@unal.edu.co) · [Instagram](https://www.instagram.com/alex.bkwa.04/) · [GitHub](https://github.com/AlexBKG)
+<a href="https://wa.me/573187315920">
+  <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
 
 <p align="center"><i>Always learning. Always building.</i></p>
 
