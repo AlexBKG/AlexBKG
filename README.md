@@ -1,6 +1,6 @@
 # ¡Hola, soy Adrian Alexander Benavides! 👋
 
-Soy estudiante de Ingeniería de Sistemas y Computación 📚💻 de la Universidad Nacional de Colombia - Sede Bogotá, apasionado por la fisica cuántica, la ciberseguridad, Machine Learning y el porque de los fenomenos del universo 💫. Me encanta aprender nuevas cosas, compartir conocimientos, adquirir nuevas habilidades y desarrollar soluciones innovadoras.
+Ingeniero de Sistemas y Computación 📚💻 de la Universidad Nacional de Colombia - Sede Bogotá, apasionado por la fisica cuántica, la ciberseguridad, Machine Learning y el porque de los fenomenos del universo 💫. Me encanta aprender nuevas cosas, compartir conocimientos, adquirir nuevas habilidades y desarrollar soluciones innovadoras.
 
 ## 🚀 Tecnologías y herramientas
 - 🔹 **Lenguajes**: Python, Java, C++
